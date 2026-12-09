@@ -1,0 +1,6 @@
+{
+  "name": "My Idol Widget",
+  "description": "Customizable home-screen design and native widget creation studio with photo collages, clocks, calendars, icons, wallpapers, stickers, and custom themes.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

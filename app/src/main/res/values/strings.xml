@@ -1,0 +1,9 @@
+<resources>
+    <string name="app_name">My Idol Widget</string>
+    <string name="widget_custom_desc">Custom photo, multi-photo, and gradient home-screen widget designed in My Idol Widget.</string>
+    <string name="widget_clock_desc">Customizable digital or analog live home-screen clock from My Idol Widget.</string>
+    <string name="widget_calendar_desc">Customizable monthly or minimal date calendar widget from My Idol Widget.</string>
+    <string name="widget_custom_label">Idol Photo Widget</string>
+    <string name="widget_clock_label">Idol Live Clock</string>
+    <string name="widget_calendar_label">Idol Calendar</string>
+</resources>
